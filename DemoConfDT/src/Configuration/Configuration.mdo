@@ -366,12 +366,16 @@
   <catalogs>Catalog.ХранилищеВариантовОтчетов</catalogs>
   <catalogs>Catalog.Встречи</catalogs>
   <catalogs>Catalog.Справочник</catalogs>
+  <catalogs>Catalog.СкладыОрганизации</catalogs>
+  <catalogs>Catalog.УдаленныеОрганизации</catalogs>
   <documents>Document.Заказ</documents>
   <documents>Document.ОперацияПоУчетуТоваров</documents>
   <documents>Document.Оплата</documents>
   <documents>Document.ПоступлениеДенег</documents>
   <documents>Document.ПриходТовара</documents>
   <documents>Document.РасходТовара</documents>
+  <documents>Document.Инвентаризация</documents>
+  <documents>Document.Приход</documents>
   <documentJournals>DocumentJournal.ДокументыПродаж</documentJournals>
   <documentJournals>DocumentJournal.ФинансовыеДокументы</documentJournals>
   <enums>Enum.ВидыТоваров</enums>
@@ -382,6 +386,7 @@
   <enums>Enum.СостоянияЗаказов</enums>
   <enums>Enum.НазначениеХарактеристик</enums>
   <enums>Enum.ИспользоватьПровайдерГеопозиционирования</enums>
+  <enums>Enum.ВидОперации</enums>
   <reports>Report.ВзаимосвязьПродажТоваров</reports>
   <reports>Report.ДашбордПродажи</reports>
   <reports>Report.ДинамикаПродаж</reports>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cdf894dd-d043-490d-b9a9-f6ffbcc1ddd1">
+  <producedTypes>
+    <refType typeId="fb27c899-b0dc-4a55-b727-72abb4cab1d4" valueTypeId="0a02e735-b065-4e53-91c9-28cefd8270e6"/>
+    <listType typeId="ef71ab60-dae1-4b18-adae-ff520f72fb52" valueTypeId="e0bfaedb-8d78-415c-b89e-cce47da9ef0e"/>
+    <managerType typeId="ae7aa36f-c6ac-4b49-834c-e32197719833" valueTypeId="b88feef2-7686-4d0e-8d5d-8a2375442c15"/>
+  </producedTypes>
+  <name>ВидОперации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид операции</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Enum>
