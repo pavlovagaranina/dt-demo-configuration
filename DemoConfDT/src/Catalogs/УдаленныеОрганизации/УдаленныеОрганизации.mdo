@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1063f801-dbe5-4334-aa62-8cd2edee4269">
+  <producedTypes>
+    <objectType typeId="e65241e7-5c4f-4563-bf91-8109288fa843" valueTypeId="a2de4ded-dbf0-4fe3-9d86-30f928c94b3f"/>
+    <refType typeId="9a100746-d0b8-4d82-83e7-8c4df9456705" valueTypeId="a9fc1fdd-d6f9-4941-ab04-ef50e0f93024"/>
+    <selectionType typeId="053496ff-8b69-450c-ba1c-ac69b6d8461c" valueTypeId="38c6110c-6b16-4dfc-a88d-e5d695c415f7"/>
+    <listType typeId="4da78ff1-ab21-409a-98b0-b28a40cfda24" valueTypeId="689ceeab-de57-44dd-b6dd-61be7b46d2c1"/>
+    <managerType typeId="c83efd99-2896-4133-9508-9fb3a263258c" valueTypeId="578a8dfc-c8cf-4a65-b9b7-4c58726742f9"/>
+  </producedTypes>
+  <name>УдаленныеОрганизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удаленные организации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.УдаленныеОрганизации.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.УдаленныеОрганизации.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

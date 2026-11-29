@@ -367,6 +367,7 @@
   <catalogs>Catalog.Встречи</catalogs>
   <catalogs>Catalog.Справочник</catalogs>
   <catalogs>Catalog.СкладыОрганизации</catalogs>
+  <catalogs>Catalog.УдаленныеОрганизации</catalogs>
   <documents>Document.Заказ</documents>
   <documents>Document.ОперацияПоУчетуТоваров</documents>
   <documents>Document.Оплата</documents>
