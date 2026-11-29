@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7fa93842-703d-43c0-b377-2a47740c6704">
+  <producedTypes>
+    <objectType typeId="3d793080-deb8-40cb-9439-bd3f1d082f18" valueTypeId="f706a64c-3edb-4409-b150-77edef378d78"/>
+    <refType typeId="8f854b67-f827-4a37-9213-22ada3ea84a6" valueTypeId="465f45bd-4be4-4246-a1df-73d5040c494c"/>
+    <selectionType typeId="2a45967c-55aa-44f7-9423-e4d1fa11640b" valueTypeId="d9fe36a0-a8c8-4068-be4a-e29e5433c22b"/>
+    <listType typeId="fef5917e-afb8-4db8-8687-b815bb2b000f" valueTypeId="0b146511-2b66-474d-95dc-b1aac0124303"/>
+    <managerType typeId="49195df3-4154-468a-8b60-61d525adf999" valueTypeId="3f09814f-be4f-4357-914c-83af6be80cdb"/>
+  </producedTypes>
+  <name>СкладыОрганизации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склады организации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СкладыОрганизации.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.СкладыОрганизации.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

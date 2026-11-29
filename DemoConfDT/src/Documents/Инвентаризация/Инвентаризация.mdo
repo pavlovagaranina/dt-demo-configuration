@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bb12e63b-ddbc-44d7-935a-e88202e12fd6">
+  <producedTypes>
+    <objectType typeId="72478cd9-d1b8-409e-9f4e-b76bade266e4" valueTypeId="c3d01e55-168e-4b42-a191-575d932bff3f"/>
+    <refType typeId="74a02b16-2b16-4942-915f-b14851f1b2bc" valueTypeId="e7b16348-0753-4a8b-a9c2-a681c1157b1a"/>
+    <selectionType typeId="4b902ca4-b783-4f06-abbb-60a37f4dbbbf" valueTypeId="2a67ef73-45cd-48d3-9310-6e73e961a463"/>
+    <listType typeId="d4b8ada0-5636-428f-aa2e-e80b3b75df99" valueTypeId="4cc6fdfc-d6dc-4492-bc3c-b315e0d58c17"/>
+    <managerType typeId="8d121916-11b4-494f-a2cd-0d4d0ffcbd3f" valueTypeId="ca2ace18-2698-4ba0-942a-53fe91e13fa6"/>
+  </producedTypes>
+  <name>Инвентаризация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Инвентаризация</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.Инвентаризация.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
