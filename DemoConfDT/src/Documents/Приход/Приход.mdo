@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f1a99f3c-4597-4870-b250-f4d354e9529b">
+  <producedTypes>
+    <objectType typeId="a5713a47-c770-4513-92ff-3cd691d3fc58" valueTypeId="9d4eb020-a36a-4c4b-a74f-dd2105c2c4e5"/>
+    <refType typeId="3da78ad3-0c41-4245-a61f-410980ba6dd7" valueTypeId="4ee4f3da-eb47-45d3-8010-6f816293d593"/>
+    <selectionType typeId="024e3cd7-43c2-41c2-92ee-63c6e3e7756f" valueTypeId="602e52e8-8472-4e8e-abc8-5224772f6478"/>
+    <listType typeId="b429e1a8-0b2e-4e19-87e3-369dfa079ee8" valueTypeId="c675df32-0f8c-455b-96a3-431f48793234"/>
+    <managerType typeId="efedc5e6-b762-4fa0-8a96-04f21991cd75" valueTypeId="6744eb5c-3e3b-42a7-86d3-2b89ccd2395c"/>
+  </producedTypes>
+  <name>Приход</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приход</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.Приход.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
