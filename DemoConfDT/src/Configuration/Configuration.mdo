@@ -338,6 +338,7 @@
   <constants>Constant.Константа2</constants>
   <constants>Constant.Константа3</constants>
   <constants>Constant.Константа1</constants>
+  <constants>Constant.Константа4</constants>
   <commonForms>CommonForm.ОбщиеНастройки</commonForms>
   <commonForms>CommonForm.НастройкиМобильногоУстройства</commonForms>
   <commonForms>CommonForm.НастройкаПочты</commonForms>
