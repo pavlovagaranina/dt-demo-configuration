@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< Upstream, based on origin/master
 <mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d38deb2b-4c10-4fc5-827f-080dbb1a6ba8">
   <producedTypes>
     <managerType typeId="c89bdd2e-ab39-421c-9afb-d64ec7030278" valueTypeId="7d03bc5f-f7ec-4e05-aaad-af61fadfc288"/>
     <valueManagerType typeId="ee2614ec-451d-4102-b1e9-ba3ee1e3117c" valueTypeId="4f263957-4987-436f-a9ed-490b529d940a"/>
     <valueKeyType typeId="7d610c1b-2489-46c9-956a-f10971a6b89a" valueTypeId="c001ceaf-b7b4-4169-b964-29f60d32b7f4"/>
+=======
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ad4d11b5-4d6b-4a36-9145-8702865ed332">
+  <producedTypes>
+    <managerType typeId="3b07d4ed-a16c-4ce6-b1a0-9aabfadbe74e" valueTypeId="6a04196c-9e69-4a76-aa16-b081e400343b"/>
+    <valueManagerType typeId="c7fdbce4-18e9-4d1c-91ac-0ce6fa4e4171" valueTypeId="8f7a5a4d-8a1d-45db-ae20-5e47de209b8f"/>
+    <valueKeyType typeId="11697d5c-0d45-47cf-8bc5-2cd4a51dff5b" valueTypeId="96feab04-75c3-4895-9da2-4548d32e17c2"/>
+>>>>>>> f9b14b6 нев ребаз
   </producedTypes>
   <name>Константа4</name>
   <synonym>
